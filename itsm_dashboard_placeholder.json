@@ -1,0 +1,30 @@
+{
+  "dashboard_title": "ITSM Service Delivery Dashboard (Placeholder)",
+  "charts": [
+    {
+      "type": "line",
+      "title": "Ticket Volume Trends (per day)",
+      "dataset": "stg_tickets"
+    },
+    {
+      "type": "bar",
+      "title": "Avg Resolution Time by Category",
+      "dataset": "avg_resolution_by_category_priority"
+    },
+    {
+      "type": "pie",
+      "title": "Closure Rate by Assigned Group",
+      "dataset": "closure_rate_by_group"
+    },
+    {
+      "type": "table",
+      "title": "Ticket Backlog (Open Tickets by Priority)",
+      "dataset": "stg_tickets"
+    }
+  ],
+  "filters": [
+    "week",
+    "category",
+    "priority"
+  ]
+}

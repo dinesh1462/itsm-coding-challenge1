@@ -1,0 +1,11 @@
+itsm_profile:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: your_postgres_host
+      user: your_db_user
+      password: your_db_password
+      port: 5432
+      dbname: your_database
+      schema: analytics
